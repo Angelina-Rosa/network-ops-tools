@@ -1,0 +1,12 @@
+# hosts.txt — one host per line
+# Format: IP   or   IP,FriendlyName
+#
+# Lines starting with # are ignored
+
+8.8.8.8,Google DNS
+1.1.1.1,Cloudflare DNS
+192.168.1.1,Default Gateway
+192.168.1.100,Device-01
+192.168.1.200,Device-02
+10.0.0.1,Core Switch
+10.0.0.2,Distribution Switch

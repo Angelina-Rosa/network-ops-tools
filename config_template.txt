@@ -1,0 +1,26 @@
+#!/bin/bash
+# config_template.txt
+# ─────────────────────────────────────────────────────────────
+# Standard Baseline Config — pushed by config_deployer.py
+# Adjust these commands for your actual device/OS type.
+# ─────────────────────────────────────────────────────────────
+
+echo "[*] Applying baseline configuration..."
+
+# Set hostname (example)
+# hostnamectl set-hostname site-device
+
+# Set DNS servers
+# echo "nameserver 8.8.8.8" > /etc/resolv.conf
+# echo "nameserver 1.1.1.1" >> /etc/resolv.conf
+
+# Set NTP server
+# timedatectl set-ntp true
+
+# Disable unused services
+# systemctl disable bluetooth 2>/dev/null || true
+
+# Set syslog server (example)
+# echo "*.* @192.168.1.50:514" >> /etc/rsyslog.conf
+
+echo "[✓] Baseline config applied successfully."
