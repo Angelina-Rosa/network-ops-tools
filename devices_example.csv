@@ -1,0 +1,6 @@
+ip,name,username,password,port
+192.168.1.1,Core-Switch,admin,password123,22
+192.168.1.2,Distribution-SW,admin,password123,22
+10.0.0.5,Radio-Gateway,admin,secret,22
+10.0.0.10,P25-Controller,admin,motorola,22
+172.16.0.1,Site-A-Router,admin,cisco123,22
