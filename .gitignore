@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+devices.csv
+pulled_configs/
+deploy_report_*.csv
+health_report_*.csv
+*.log
